@@ -1,0 +1,6 @@
+httpx==0.29.0
+mcp==2.3.0
+mcp-types==2.3.0
+pydantic==2.14.2
+PyJWT==2.15.1
+redis==7.1.1
