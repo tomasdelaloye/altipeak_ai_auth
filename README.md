@@ -3,9 +3,9 @@
 # GitHub installation
 
 ```bash
-pip install git+https://github.com/tomasdelaloye/altipeak_ai_auth.git@v0.1.0
+pip install git+https://github.com/tomasdelaloye/altipeak_ai_auth.git@main
 ```
 
 ```txt
-altipeak-ai-auth @ git+https://github.com/tomasdelaloye/altipeak_ai_auth.git@v0.1.0
+altipeak-ai-auth @ git+https://github.com/tomasdelaloye/altipeak_ai_auth.git@main
 ```
